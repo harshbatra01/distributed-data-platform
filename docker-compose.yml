@@ -1,0 +1,6 @@
+version: "3.8"
+services:
+  app:
+    image: eclipse-temurin:17-jre
+    command: ["java","-version"]
+
